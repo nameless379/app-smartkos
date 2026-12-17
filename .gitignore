@@ -1,0 +1,17 @@
+# Java / Maven
+backend/target/
+*.class
+
+# Node / Vite
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+
+# Local environment and IDE files
+.env
+.env.local
+*.iml
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
